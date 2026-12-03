@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Nigeria and West Africa with Genius Events & Tours. Discover upcoming backpacking trips, cultural routes and group adventures.">
+<title>Genius Events & Tours — Backpack West Africa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="tours.js" defer></script>
+<script src="route-data.js" defer></script>
+<script src="route-map.js" defer></script>
+<script src="app.js" defer></script>
+<script src="photo-viewer.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="section-motion.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#trips">Skip to trips</a>
+<header class="top" id="top">
+  <a class="brand header-wordmark" href="#top">genius events <span class="wordmark-amp">&amp;</span> tours</a>
+  <nav aria-label="Main navigation"><a href="#destinations">Destinations</a><a href="#trips">Trips</a><a href="#about">About</a><a href="#journal">Journal</a><a href="#faq">FAQs</a><a href="/my-trips">My Trips</a></nav>
+  <a class="button primary top-button" href="#trips">Explore trips</a>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-image is-visible" src="assets/hero.webp?quality=hd" alt="" fetchpriority="high">
+      <img class="hero-image" alt="">
+    </div>
+    <div class="hero-shade"></div>
+    <button type="button" class="hero-photo-button" aria-label="Enlarge current destination photo" data-hero-zoom></button>
+    <div class="hero-body">
+      <p class="eyebrow"><span></span> BACKPACKING ACROSS WEST AFRICA</p>
+      <h1 id="hero-title"><span>PACK LIGHT.</span><em>GO DEEP.</em></h1>
+      <p class="hero-copy">Climb Olumo Rock, hike to the Erin-Ijesha waterfalls, and follow the coast from Ghana to Benin Republic with people who love the road as much as you do.</p>
+      <a class="button primary" href="#trips">Find your trip</a>
+    </div>
+    <div class="hero-controls"><span class="photo-label">Obudu, Nigeria</span><div class="hero-buttons" role="group" aria-label="Hero slideshow" hidden><button type="button" data-hero="previous" aria-label="Previous destination photo">‹</button><button type="button" data-hero="pause" aria-label="Pause slideshow" aria-pressed="false">Pause</button><button type="button" data-hero="next" aria-label="Next destination photo">›</button></div></div>
+  </section>
+  <div class="ribbon">
+    <div class="ribbon-track"><span>LOCAL GUIDES</span><b aria-hidden="true">✳</b><span>GROUP ADVENTURES</span><b aria-hidden="true">✳</b><span>WEST AFRICAN CULTURE</span></div>
+    <button type="button" class="ribbon-pause" aria-label="Pause banner motion" hidden>Ⅱ</button>
+  </div>
+  <section id="destinations" class="destination-band">
+    <div class="wrap destination-motion">
+      <svg class="destination-trail" aria-hidden="true" hidden><path class="destination-trail-line"/><path class="destination-trail-hop" fill="none"/><rect class="destination-trail-marker" x="-5.5" y="-5.5" width="11" height="11" rx="2"/></svg>
+      <div class="section-title"><div><p class="eyebrow"><span class="destination-square" aria-hidden="true"></span><strong class="destination-label">DESTINATIONS</strong></p><h2>WHERE TO<br>NEXT?</h2></div><p>Choose a country to see the routes that take you there.</p></div>
+      <div class="destinations">
+        <div class="destination-card"><button type="button" aria-label="Enlarge photo of Nigeria" data-photo-zoom="Nigeria"><img src="assets/hero.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Nigeria">Nigeria</a></div>
+        <div class="destination-card"><button type="button" aria-label="Enlarge photo of Ghana" data-photo-zoom="Ghana"><img src="assets/accra.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Ghana">Ghana</a></div>
+        <div class="destination-card"><button type="button" aria-label="Enlarge photo of Togo" data-photo-zoom="Togo"><img src="assets/lome.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Togo">Togo</a></div>
+        <div class="destination-card"><button type="button" aria-label="Enlarge photo of Benin Republic" data-photo-zoom="Benin Republic"><img src="assets/ouidah.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Benin Republic">Benin Republic</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="trips" class="catalog"><div class="wrap">
+    <div class="section-title">
+      <div><p class="eyebrow"><span></span> DEC 2026 – 2027</p><h2>THE NEXT<br>DEPARTURES<span>.</span></h2></div>
+      <p>Find your route, from rock climbs and waterfall hikes to carnival streets and coastal markets. Dates are proposed until bookings open.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by country">
+      <button type="button" data-country="all" aria-pressed="true">All trips</button>
+      <button type="button" data-country="Nigeria" aria-pressed="false">Nigeria</button>
+      <button type="button" data-country="Ghana" aria-pressed="false">Ghana</button>
+      <button type="button" data-country="Togo" aria-pressed="false">Togo</button>
+      <button type="button" data-country="Benin Republic" aria-pressed="false">Benin Republic</button>
+    </div>
+    <div class="cards" id="cards" aria-live="polite"></div>
+    <button class="button outline more" id="more" type="button">Show all departures</button>
+    <p class="price-note">Estimated starting prices per person are based on the proposed itinerary. The confirmed price appears when booking opens.</p>
+    <noscript>Enable JavaScript to browse the departure calendar and itineraries.</noscript>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <button type="button" class="about-image" data-photo-zoom aria-label="Enlarge the Olumo Rock photo"><img src="assets/abeokuta.webp?quality=hd" alt="Olumo Rock in Abeokuta" loading="lazy"></button>
+    <div class="about-copy"><p class="eyebrow"><span></span> ABOUT GENIUS</p><h2>WEST AFRICA,<br>UP CLOSE<span>.</span></h2><p>Based in Lagos, Genius Events &amp; Tours brings Africans on the continent and across the diaspora together through travel. We start with the places, people, and traditions that make each route worth taking.</p><a class="button primary" href="#trips">Browse departures</a></div>
+  </section>
+  <section class="how-band" id="how-to-book">
+    <div class="wrap">
+      <div class="section-title"><div><p class="eyebrow"><span></span> HOW BOOKING WORKS</p><h2>FROM PLAN<br>TO PACKED.</h2></div></div>
+      <ol class="booking-steps">
+        <li><h3>Pick a departure</h3><p>Check the route, date and starting price. Select Book now to see if the departure is open.</p></li>
+        <li><h3>Pay with Bachs</h3><p>When booking opens, pay through Bachs and enter the email where you want to receive your ticket.</p></li>
+        <li><h3>Get your ticket</h3><p>Once payment is confirmed, your ticket arrives by email. Keep it for check-in.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="journal-band" id="journal">
+    <div class="wrap">
+      <div class="section-title"><div><p class="eyebrow"><span></span> THE TRAVEL JOURNAL</p><h2>BEFORE YOU<br>HIT THE ROAD<span>.</span></h2></div></div>
+      <div class="journal-grid">
+        <article><button class="journal-image" type="button" data-photo-zoom aria-label="Enlarge destination photo"><img src="assets/erin.webp?quality=hd" alt="Cascade at Erin-Ijesha Waterfalls" loading="lazy"></button><details><summary>Pack for the waterfall trail</summary><p>Pack shoes with grip for wet rock, a dry bag for your phone, a refillable bottle and a change of clothes. At Erin-Ijesha, follow your guide’s lead on which tiers to climb.</p></details></article>
+        <article><button class="journal-image" type="button" data-photo-zoom aria-label="Enlarge destination photo"><img src="assets/ouidah.webp?quality=hd" alt="Door of No Return memorial in Ouidah" loading="lazy"></button><details><summary>Prepare for a cross-border trip</summary><p>Check the current entry and health requirements for your passport before departure. Keep your documents handy for the border and leave room in your itinerary for crossing times.</p></details></article>
+        <article><button class="journal-image" type="button" data-photo-zoom aria-label="Enlarge destination photo"><img src="assets/abeokuta.webp?quality=hd" alt="Olumo Rock in Abeokuta" loading="lazy"></button><details><summary>Explore Abeokuta beyond Olumo Rock</summary><p>After the climb, make time for the Egba food trail and the stalls selling adire. Ask before photographing people or workshops.</p></details></article>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="faq-band"><div class="faq wrap">
+    <div><p class="eyebrow"><span></span> BEFORE YOU GO</p><h2>TRIP FAQs<span>.</span></h2></div>
+    <div>
+      <details><summary>Can I join a trip on my own?</summary><p>Yes. The routes are designed for groups, so you can come on your own or bring friends.</p></details>
+      <details><summary>When can I book?</summary><p>Each route shows its booking status. You’ll be able to book when its date, price and checkout are confirmed.</p></details>
+      <details><summary>How do I pay and get my ticket?</summary><p>Open a departure with booking available and continue to Bachs checkout. Use the email address where you want to receive your ticket. Genius Events &amp; Tours emails your ticket once Bachs confirms the payment.</p></details>
+      <details><summary>What should I pack?</summary><p>Start with a comfortable backpack, walk-ready shoes, a refillable water bottle, and a light rain layer. Check your departure details for activity-specific gear.</p></details>
+    </div>
+  </div></section>
+</main>
+<footer class="site-footer">
+<div class="footer-poster">
+  <p aria-hidden="true">✳ PACK LIGHT / GO DEEP / PACK LIGHT ✳</p>
+  <p class="poster-echo" aria-hidden="true">GO DEEP / ✳ / PACK LIGHT / GO DEEP</p>
+  <div class="wrap"><h2>SEE YOU<br>ON THE ROAD.</h2><a class="button outline" href="#trips">Find your trip</a></div>
+</div>
+<div class="footer">
+  <a class="brand" href="#top" aria-label="Genius Events and Tours home"><span class="brand-mark" aria-hidden="true">✳</span><span>genius<span class="brand-sub">events and tours</span></span></a>
+  <p>Lagos, Nigeria · Powered by Genius Creative Brands</p>
+  <a href="credits.html">Credits</a>
+</div></footer>
+<dialog id="tour-dialog" aria-labelledby="tour-title">
+  <form method="dialog"><button class="close" aria-label="Close trip details">×</button></form>
+  <div class="detail"><p class="eyebrow" id="tour-meta"></p><h2 id="tour-title"></h2><section id="tour-route" class="tour-route" aria-labelledby="route-heading" hidden>
+      <div class="route-header"><h3 id="route-heading">Tour route</h3><button type="button" data-route-replay>Replay route</button></div>
+      <svg viewBox="0 0 560 296" role="img" aria-label="Proposed road route in departure-to-arrival order">
+        <defs><pattern id="route-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#41575a" stroke-opacity=".14"/></pattern></defs>
+        <g class="route-land"></g><rect width="560" height="296" fill="url(#route-grid)"/>
+        <path class="route-track"/><path class="route-line"/><g class="route-pins"></g>
+        <g class="route-bus"><circle cy="-18" r="13"/><rect x="-7" y="-25" width="14" height="11" rx="2"/><path d="M-4 -22H4M-4 -17h1m6 0h1M-4 -14v2m8 -2v2"/></g>
+      </svg>
+      <ol aria-label="Stops in travel order"></ol>
+    </section>
+    <p id="tour-description"></p>
+    <button type="button" class="detail-photo" data-photo-zoom aria-label="Enlarge trip photo"><img id="detail-image" alt=""></button>
+    <h3>Route highlights</h3><ul id="tour-stops"></ul><div id="tour-booking"></div></div>
+</dialog>
+<dialog id="photo-viewer" aria-label="Enlarged destination photo">
+  <form method="dialog"><button class="close" aria-label="Close enlarged photo">×</button></form>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+</body>
+</html>
