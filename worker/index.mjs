@@ -17,6 +17,7 @@ function checkoutSettings(env) {
 }
 
 function productFor(tour, settings) {
+  if (tour.retired) return null;
   const product = settings[tour.id];
   if (!product || !/^prod_[a-zA-Z0-9]+$/.test(product.id) || !/^[1-9]\d*(\.\d{1,2})?$/.test(product.amount) || product.currency !== 'NGN' || !Number.isSafeInteger(product.capacity) || product.capacity < 1 || !Number.isSafeInteger(Math.round(Number(product.amount) * 100))) return null;
   return product;
@@ -255,7 +256,7 @@ export default {
           const available = product && tour.date >= new Date().toISOString().slice(0, 10);
           return available ? {...tour, bookable:true, price:Number(product.amount), testCheckout:env.BACHS_API_KEY.startsWith('sk_sandbox_')} : tour;
         });
-        return new Response('window.departures = ' + JSON.stringify(publicTours), {headers:{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'no-store'}});
+        return new Response('window.departures = ' + JSON.stringify(publicTours) + ';window.events2027 = ' + JSON.stringify(events2027) + ';', {headers:{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'no-store'}});
       }
       const asset = siteAssets[path === '/' ? '/index.html' : path];
       if (typeof asset !== 'object' || !asset.type) return response('Page not found', 404);

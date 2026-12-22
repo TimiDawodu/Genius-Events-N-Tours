@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore Nigeria and West Africa with Genius Events & Tours. Discover upcoming backpacking trips, cultural routes and group adventures.">
-<title>Genius Events & Tours — Backpack West Africa</title>
+<meta name="description" content="Explore Africa with Genius Events & Tours: 52 weekly adventures and 12 cultural events in 2027.">
+<title>Genius Events & Tours — Explore Africa 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
 <a class="skip" href="#trips">Skip to trips</a>
 <header class="top" id="top">
   <a class="brand header-wordmark" href="#top">genius events <span class="wordmark-amp">&amp;</span> tours</a>
-  <nav aria-label="Main navigation"><a href="#destinations">Destinations</a><a href="#trips">Trips</a><a href="#about">About</a><a href="#journal">Journal</a><a href="#faq">FAQs</a><a href="/my-trips">My Trips</a></nav>
+  <nav aria-label="Main navigation"><a href="#destinations">Destinations</a><a href="#trips">Tours</a><a href="#events">Events</a><a href="#about">About</a><a href="#journal">Journal</a><a href="#faq">FAQs</a><a href="/my-trips">My Trips</a></nav>
   <a class="button primary top-button" href="#trips">Explore trips</a>
 </header>
 <main>
@@ -33,15 +33,15 @@
     <div class="hero-shade"></div>
     <button type="button" class="hero-photo-button" aria-label="Enlarge current destination photo" data-hero-zoom></button>
     <div class="hero-body">
-      <p class="eyebrow"><span></span> BACKPACKING ACROSS WEST AFRICA</p>
+      <p class="eyebrow"><span></span> EXPLORE AFRICA · 2027</p>
       <h1 id="hero-title"><span>PACK LIGHT.</span><em>GO DEEP.</em></h1>
-      <p class="hero-copy">Climb Olumo Rock, hike to the Erin-Ijesha waterfalls, and follow the coast from Ghana to Benin Republic with people who love the road as much as you do.</p>
+      <p class="hero-copy">From Nigeria and West Africa to East Africa, Mauritius and Seychelles. 52 weekly tours and 12 events, with people who love the road as much as you do.</p>
       <a class="button primary" href="#trips">Find your trip</a>
     </div>
     <div class="hero-controls"><span class="photo-label">Obudu, Nigeria</span><div class="hero-buttons" role="group" aria-label="Hero slideshow" hidden><button type="button" data-hero="previous" aria-label="Previous destination photo">‹</button><button type="button" data-hero="pause" aria-label="Pause slideshow" aria-pressed="false">Pause</button><button type="button" data-hero="next" aria-label="Next destination photo">›</button></div></div>
   </section>
   <div class="ribbon">
-    <div class="ribbon-track"><span>LOCAL GUIDES</span><b aria-hidden="true">✳</b><span>GROUP ADVENTURES</span><b aria-hidden="true">✳</b><span>WEST AFRICAN CULTURE</span></div>
+    <div class="ribbon-track"><span>LOCAL GUIDES</span><b aria-hidden="true">✳</b><span>GROUP ADVENTURES</span><b aria-hidden="true">✳</b><span>AFRICAN CULTURE</span></div>
     <button type="button" class="ribbon-pause" aria-label="Pause banner motion" hidden>Ⅱ</button>
   </div>
   <section id="destinations" class="destination-band">
@@ -54,35 +54,39 @@
         <div class="destination-card"><button type="button" aria-label="Enlarge photo of Togo" data-photo-zoom="Togo"><img src="assets/lome.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Togo">Togo</a></div>
         <div class="destination-card"><button type="button" aria-label="Enlarge photo of Benin Republic" data-photo-zoom="Benin Republic"><img src="assets/ouidah.webp?quality=hd" alt="" loading="lazy"></button><a href="#trips" data-destination="Benin Republic">Benin Republic</a></div>
       </div>
+      <div class="destination-extra" aria-label="More 2027 destinations"><a href="#trips" data-destination="Senegal">Senegal</a><a href="#trips" data-destination="Rwanda">Rwanda</a><a href="#trips" data-destination="Uganda">Uganda</a><a href="#trips" data-destination="Kenya">Kenya</a><a href="#trips" data-destination="Tanzania">Tanzania</a><a href="#trips" data-destination="Mauritius">Mauritius</a><a href="#trips" data-destination="Seychelles">Seychelles</a><a href="#trips" data-destination="South Africa">South Africa</a></div>
     </div>
   </section>
   <section id="trips" class="catalog"><div class="wrap">
     <div class="section-title">
-      <div><p class="eyebrow"><span></span> DEC 2026 – 2027</p><h2>THE NEXT<br>DEPARTURES<span>.</span></h2></div>
-      <p>Find your route, from rock climbs and waterfall hikes to carnival streets and coastal markets. Dates are proposed until bookings open.</p>
+      <div><p class="eyebrow"><span></span> 2027 TOUR CALENDAR</p><h2>THE NEXT<br>DEPARTURES<span>.</span></h2></div>
+      <p>52 weekly departures across Africa. Find your destination and dates. All 2027 itineraries are proposed until bookings open.</p>
     </div>
-    <div class="filters" role="group" aria-label="Filter by country">
-      <button type="button" data-country="all" aria-pressed="true">All trips</button>
-      <button type="button" data-country="Nigeria" aria-pressed="false">Nigeria</button>
-      <button type="button" data-country="Ghana" aria-pressed="false">Ghana</button>
-      <button type="button" data-country="Togo" aria-pressed="false">Togo</button>
-      <button type="button" data-country="Benin Republic" aria-pressed="false">Benin Republic</button>
+    <div class="calendar-controls">
+      <label>Year<select id="year-filter"><option value="2027">2027</option><option value="2026">December 2026</option></select></label>
+      <label>Month<select id="month-filter"><option value="all">All months</option><option value="01">January</option><option value="02">February</option><option value="03">March</option><option value="04">April</option><option value="05">May</option><option value="06">June</option><option value="07">July</option><option value="08">August</option><option value="09">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
+      <label>Country<select id="country-filter"><option value="all">All countries</option><option>Nigeria</option><option>Ghana</option><option>Togo</option><option>Benin Republic</option><option>Senegal</option><option>Rwanda</option><option>Uganda</option><option>Kenya</option><option>Tanzania</option><option>Mauritius</option><option>Seychelles</option><option>South Africa</option></select></label>
+      <p id="tour-count" aria-live="polite"></p>
     </div>
     <div class="cards" id="cards" aria-live="polite"></div>
     <button class="button outline more" id="more" type="button">Show all departures</button>
-    <p class="price-note">Estimated starting prices per person are based on the proposed itinerary. The confirmed price appears when booking opens.</p>
+    <p class="price-note">All dates are proposed. Estimated prices are provided where available; final prices and availability will be confirmed before bookings open.</p>
     <noscript>Enable JavaScript to browse the departure calendar and itineraries.</noscript>
     </div>
   </section>
+  <section id="events" class="events-band"><div class="wrap">
+    <div class="section-title"><div><p class="eyebrow"><span></span> 2027 EVENT CALENDAR</p><h2>MEET. CREATE.<br>CELEBRATE<span>.</span></h2></div><p>12 events from January to December in Lagos, Nigeria. Dates are proposed; venues and ticket details will be announced when confirmed.</p></div>
+    <div class="events-grid" id="event-cards"></div>
+  </div></section>
   <section id="about" class="about">
     <button type="button" class="about-image" data-photo-zoom aria-label="Enlarge the Olumo Rock photo"><img src="assets/abeokuta.webp?quality=hd" alt="Olumo Rock in Abeokuta" loading="lazy"></button>
-    <div class="about-copy"><p class="eyebrow"><span></span> ABOUT GENIUS</p><h2>WEST AFRICA,<br>UP CLOSE<span>.</span></h2><p>Based in Lagos, Genius Events &amp; Tours brings Africans on the continent and across the diaspora together through travel. We start with the places, people, and traditions that make each route worth taking.</p><a class="button primary" href="#trips">Browse departures</a></div>
+    <div class="about-copy"><p class="eyebrow"><span></span> ABOUT GENIUS</p><h2>AFRICA,<br>UP CLOSE<span>.</span></h2><p>Based in Lagos, Genius Events &amp; Tours brings Africans on the continent and across the diaspora together through travel. We start with the places, people, and traditions that make each route worth taking.</p><a class="button primary" href="#trips">Browse departures</a></div>
   </section>
   <section class="how-band" id="how-to-book">
     <div class="wrap">
       <div class="section-title"><div><p class="eyebrow"><span></span> HOW BOOKING WORKS</p><h2>FROM PLAN<br>TO PACKED.</h2></div></div>
       <ol class="booking-steps">
-        <li><h3>Pick a departure</h3><p>Check the route, date and starting price. Select Book now to see if the departure is open.</p></li>
+        <li><h3>Pick a departure</h3><p>Check the route, date and starting price. Open the trip details to check if booking is available.</p></li>
         <li><h3>Pay with Bachs</h3><p>When booking opens, pay through Bachs and enter the email where you want to receive your ticket.</p></li>
         <li><h3>Get your ticket</h3><p>Once payment is confirmed, your ticket arrives by email. Keep it for check-in.</p></li>
       </ol>
