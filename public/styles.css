@@ -234,7 +234,7 @@ section.catalog{background:var(--paper)}
 
 .header-wordmark .wordmark-amp{color:var(--orange)}
 
-/* 2027 departure and events calendar. Existing imagery is only used for its own destination. */
+/* 2027 departure calendar. Existing imagery is only used for its own destination. */
 .destination-extra{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
 .destination-extra a{border:1px solid #fff5;padding:10px 15px;font-size:.94rem;font-weight:700}
 .destination-extra a:hover{border-color:var(--orange);color:var(--orange)}
@@ -254,13 +254,5 @@ section.catalog{background:var(--paper)}
 .card.no-photo .card-text{position:relative;inset:auto;margin:84px 18px 22px}
 .card.no-photo .card-text h3{font-size:clamp(1.65rem,2.6vw,2.7rem);line-height:1.03}
 .empty-list{padding:26px;border:1px solid #b2afa7;grid-column:1/-1;margin:0}
-.events-band{padding:84px 0 90px;background:#f0eee8;border-top:1px solid #d2cec4}
-.events-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.event-card{background:var(--paper);border:1px solid #d3cfc5;padding:26px;display:flex;flex-direction:column;min-height:244px}
-.event-card time{font-size:.92rem;color:#ac330c;font-weight:900;line-height:1.4;margin-bottom:14px}
-.event-card h3{font-size:clamp(1.5rem,2.5vw,2.35rem);font-weight:1000;letter-spacing:-.045em;line-height:1.05}
-.event-card p{line-height:1.5;margin:10px 0 0}
-.event-card .event-destination{font-size:.9rem;font-weight:800}
-.event-card .event-status{border-top:1px solid #d3cfc5;margin-top:auto;padding-top:18px;color:#565149;font-size:.82rem;font-weight:700}
-@media(max-width:780px){.events-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.events-band{padding-block:58px}#tour-count{margin:0;width:100%}.calendar-controls label{flex:1}.calendar-controls select{width:100%;min-width:0}}
-@media(max-width:500px){.events-grid{grid-template-columns:1fr}.calendar-controls label{flex-basis:43%}.top nav a[href="#events"]{display:inline}.card .destination-line{font-size:.9rem}.card .date-line{font-size:.85rem}.event-card{min-height:220px}}
+@media(max-width:780px){#tour-count{margin:0;width:100%}.calendar-controls label{flex:1}.calendar-controls select{width:100%;min-width:0}}
+@media(max-width:500px){.calendar-controls label{flex-basis:43%}.card .destination-line{font-size:.9rem}.card .date-line{font-size:.85rem}}

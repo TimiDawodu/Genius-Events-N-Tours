@@ -4,7 +4,6 @@ const dialog = document.querySelector('#tour-dialog');
 const yearFilter = document.querySelector('#year-filter');
 const monthFilter = document.querySelector('#month-filter');
 const countryFilter = document.querySelector('#country-filter');
-const eventCards = document.querySelector('#event-cards');
 const resultCount = document.querySelector('#tour-count');
 const tourDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const money = new Intl.NumberFormat('en-NG', {style:'currency', currency:'NGN', minimumFractionDigits:0, maximumFractionDigits:2});
@@ -145,22 +144,6 @@ more.addEventListener('click', () => {
   cards.children[6]?.querySelector('.card-actions button')?.focus();
 });
 
-function renderEvents() {
-  eventCards.replaceChildren(...events2027.map(event => {
-    const card = document.createElement('article');
-    card.className = 'event-card';
-    const date = document.createElement('time');
-    date.dateTime = event.date;
-    date.textContent = dateRange(event);
-    const name = Object.assign(document.createElement('h3'), {textContent:event.name});
-    const destination = Object.assign(document.createElement('p'), {className:'event-destination',textContent:event.city + ', ' + event.country});
-    const description = Object.assign(document.createElement('p'), {textContent:event.description});
-    const status = Object.assign(document.createElement('p'), {className:'event-status',textContent:'Proposed · Tickets not open'});
-    card.append(date, name, destination, description, status);
-    return card;
-  }));
-}
-renderEvents();
 dialog.addEventListener('close', () => {
   stopRouteAnimation();
   activeCard?.focus();
